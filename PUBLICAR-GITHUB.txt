@@ -1,0 +1,19 @@
+REPOSITÓRIO PRONTO COM AS CORREÇÕES SOLICITADAS
+
+Correções aplicadas:
+- Removido o texto duplicado do hero: "Casa de Alto Padrão à Venda / Alphaville II | Urbanova".
+- Removida a foto/faixa de prévia acima da galeria.
+- Removida a primeira foto repetida da galeria.
+- Mantida a seção Clube Alphaville II.
+- Removidos quadros pretos das fotos.
+- WhatsApp mantido: (12) 97814-0636.
+
+Galeria final da casa: 48 fotos.
+Fotos do clube: 14 fotos.
+
+Como publicar:
+1. Extraia este ZIP.
+2. No GitHub, abra o repositório correto.
+3. Faça upload de TODO o conteúdo extraído, substituindo os arquivos atuais.
+4. Clique em Commit changes.
+5. Aguarde o GitHub Pages atualizar.
